@@ -1,0 +1,192 @@
+{
+ "format": 1,
+ "version": "2026.12.2",
+ "date": "2026-12-12",
+ "appMin": "1.2.0",
+ "journal": [
+  "Substances CMR : liste de l'annexe VI du règlement CLP à jour de la 23e ATP (CNRS Prévention du risque chimique, octobre 2025) : 1 694 entrées au lieu de 871, avec nom anglais, mentions H, pictogrammes, limites de concentration spécifiques, notes et catégorie « lactation ».",
+  "35 substances reclassées, par exemple diuron, 1,4-dioxane et 1,1-dichloroéthylène désormais cancérogènes 1B, oxyde d'éthylène reprotoxique 1B.",
+  "Procédés cancérogènes de l'arrêté du 26 octobre 2020 modifié (poussières de bois, silice cristalline, gaz d'échappement Diesel…) et fiches d'aide à la substitution de l'INRS."
+ ],
+ "fichiers": {
+  "dangers": {
+   "chemin": "2026.12.2/dangers.json",
+   "sha256": "b10a425104009f50fbede8fa4b48159f32404424e19747e08749159a1986f224",
+   "octets": 39091
+  },
+  "cadreLegal": {
+   "chemin": "2026.12.2/cadreLegal.json",
+   "sha256": "4ea00018d35104d5dc1ef10281ba6557692bca9badfdea77e236d37e8261a202",
+   "octets": 4378
+  },
+  "sources": {
+   "chemin": "2026.12.2/sources.json",
+   "sha256": "198b02dd0be9f111fc6368ef5adec291aeb41a3bf1349faf263e4c5f58e824fd",
+   "octets": 5605
+  },
+  "principes": {
+   "chemin": "2026.12.2/principes.json",
+   "sha256": "848394edd05ca1a012dbae466fabfa53f444b3b1d587e6ce1478cacef1c531ac",
+   "octets": 509
+  },
+  "penibilite": {
+   "chemin": "2026.12.2/penibilite.json",
+   "sha256": "91035fc92e7dedc494dd6e8975fe9f7eedbdb5ecae06281f39dbbd03282058ee",
+   "octets": 1782
+  },
+  "vlep": {
+   "chemin": "2026.12.2/vlep.json",
+   "sha256": "25be34049c1251d06b646923f99f88af4518e1f787dd9b0f84f4991317bce46c",
+   "octets": 199455
+  },
+  "cmr": {
+   "chemin": "2026.12.2/cmr.json",
+   "sha256": "6f6fd1aa6d56de4454a72c7535719a6fe76d40c7216cc76144d828304cd3921e",
+   "octets": 1056341
+  },
+  "mentionsH": {
+   "chemin": "2026.12.2/mentionsH.json",
+   "sha256": "daf6c33852724a32b4ecfe74ff98ce65240fc1907b9f81be2620e2f77552b291",
+   "octets": 25613
+  },
+  "rh": {
+   "chemin": "2026.12.2/rh.json",
+   "sha256": "eb927ee22bc66deb5095e0c7ba1355c48e0a806e948bdd59e118e7d27d2d56aa",
+   "octets": 61602
+  },
+  "secteurs": {
+   "chemin": "2026.12.2/secteurs.json",
+   "sha256": "6e1f71c241bbc07708201cbd3a68b26fb36d56ab7f67a2cf757fe08437e5d3ed",
+   "octets": 12376
+  },
+  "transverses": {
+   "chemin": "2026.12.2/transverses.json",
+   "sha256": "3e71d229fcc0239fc65c1baf5ded3941a1fdc6c0220f7cbcf52a84e7300208b7",
+   "octets": 31
+  },
+  "chaleur": {
+   "chemin": "2026.12.2/chaleur.json",
+   "sha256": "b8c3475cbdb0c05b3f64e72c5ee48b78716a059310312c838df171411cd3a02d",
+   "octets": 5909
+  }
+ },
+ "empreintes": [
+  {
+   "url": "https://www.inrs.fr/demarche/evaluation-risques-professionnels/ce-qu-il-faut-retenir.html",
+   "empreinte": "c0535628514e4b548e8a6a19fb8944c84770bf3f5ecba176a7668d967cfb5e54",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/demarche/document-unique.html",
+   "empreinte": "2b49c9dc5e82cd80d3306bc572874e562adb03b791e2f766ff51ecae48dc086b",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/media.html?refINRS=ED%206403",
+   "empreinte": "71492637c0c429bb67f8e314251165d13f86d21a08b3f5c1867397ecec3077c2",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/publications/bdd/vlep.html",
+   "empreinte": "bf30bed9b512bfea2055344925f8650713c6113cf034327418edcf8a66c69b59",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/risques/chimiques/reglementation.html",
+   "empreinte": "b3570ec674d59db5c390eb325d47582103658ba052240e17922f4fb35c1ba1db",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/risques/cmr-agents-chimiques.html",
+   "empreinte": "8eb8b02699ff51e080c4502bbed2488e66533c8a57ceee5521d65acba0d45539",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/metiers/oira-outil-tpe.html",
+   "empreinte": "28eb70875bb27c1707fa000f4ead19b70b9a92d5722fc5f65a169b3d8aab0939",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/publications/outils/seirich.html",
+   "empreinte": "7b8ad7326109dd854bf823e2f4707826128f5145f523a95397a030cf74452791",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/risques/agressions-violences-externes.html",
+   "empreinte": "8103f54cda7d5f52b4883239a387f2b790a0d92e26c95d7e196f2bb19c1bdf22",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.preventionbtp.fr/outils-en-ligne/document-unique",
+   "empreinte": "45d99239eb926866340588987f83de72eeae734b582911950ac7f541a205de0b",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://ssa.msa.fr/risques/",
+   "empreinte": "5aaed7216b1571305a61c35c4c5755a214d9920258f92ecceb26cb41155cf446",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.carsat-aquitaine.fr/home/entreprise/risques-professionnels/demarche-de-prevention.html",
+   "empreinte": "6c9590bcc5a3cd903c9305075a144a6205d166486299879e15ba73f8cb80f8b2",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.carsat-pl.fr/home/entreprise/prevenir-risques-professionnels/demarche-prevention.html",
+   "empreinte": "2459e519e7a8d5f1fde1af5da847a7997d4de2aa429cb71b420cb8e1ab1c3cd2",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.carsat-bfc.fr/entreprise/mettre-en-place-une-demarche-de-prevention",
+   "empreinte": "de4af50af54903bd97a3c4c6f81ca2e34ff6af2fdd4e80c79bf912b822ee9c97",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.carsat-cvl.fr/home/entreprise/prevenir-risques-pros/mettre-en-place-une-demarche-de.html",
+   "empreinte": "22907a8c5d8ef971883890e0bb9d4f526fcd9b6f37d85a0e16cea86e4afe55da",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/risques/chaleur/reglementation.html",
+   "empreinte": "2997b22bc9015c33de8d5ffd544b500b97c62d9152ccfcddec87707e239a63f3",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/risques/bruit/reglementation.html",
+   "empreinte": "2b84e5d8bd41a180210d5f180a56904e92fa29fe7194730fd0f47445bd92095e",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://travail-emploi.gouv.fr/le-document-unique-devaluation-des-risques-professionnels-duerp",
+   "suivi": "flux",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.anact.fr/guide-risques-psychosociaux-des-cles-pour-une-prevention-adaptee",
+   "suivi": "plan",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.anact.fr/sante-femmes-travail-agenda-sensibilisation-formation-region",
+   "suivi": "plan",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.prc.cnrs.fr/outils/la-liste-des-substances-cmr/",
+   "empreinte": "d88a363cb4646699ab849013bda6faaafd3509bd41d14ccf029104179f992555",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/risques/cmr-agents-chimiques/reglementation.html",
+   "empreinte": "729b1f2c2b94c7530547e5205ceee708622aeca4cf916b5ea570d0e6aae5886d",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/publications/bdd/far-fas.html",
+   "empreinte": "5a879c595c2bfbaed9293368f833d7c27e0adcbfff608acd8bdb2c087e3437f0",
+   "relueLe": "2026-12-12"
+  }
+ ],
+ "publiePar": "Patrick Gareau",
+ "application": "1.10.0"
+}
