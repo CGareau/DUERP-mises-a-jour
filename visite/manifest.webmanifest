@@ -1,0 +1,16 @@
+{
+  "name": "Visite terrain — DUERP",
+  "short_name": "Visite DUERP",
+  "description": "Visite terrain hors ligne pour le document unique : check-list par unité de travail, constats et photos, échangés par fichier avec l'application DUERP du poste.",
+  "lang": "fr",
+  "start_url": "./visite.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f5ff",
+  "theme_color": "#4835e1",
+  "icons": [
+    { "src": "./icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

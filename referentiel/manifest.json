@@ -1,0 +1,216 @@
+{
+ "format": 1,
+ "version": "2026.12.4",
+ "date": "2026-12-12",
+ "appMin": "1.12.0",
+ "journal": [
+  "Affichages obligatoires (nouvelle section, application 1.12.0 ou plus récente) : coordonnées utiles (D. 4711-1), consignes incendie (R. 4227-37 et R. 4227-38), harcèlement moral et sexuel (L. 1152-4, L. 1153-5, D. 1151-1), discriminations (L. 1142-6), égalité de rémunération (R. 3221-2), interdiction de vapoter (R. 3513-3) et horaires collectifs (D. 3171-2 à D. 3171-5), avec le texte des articles à reproduire.",
+  "Cadre légal : six obligations d'affichage et d'information ajoutées.",
+  "Bibliothèque métier (nouvelle section « metiers », application 1.12.0 ou plus récente) : 80 métiers de TPE et PME, 1 109 situations de travail et 5 942 mesures avec identifiants stables, reformulées depuis l'INRS, l'OPPBTP, l'Assurance maladie, les Carsat, la Cramif, la MSA et Thalie Santé, et pour quelques métiers depuis les centres de gestion de la fonction publique territoriale, la Sécurité routière et l'Autorité de sûreté nucléaire. Bâtiment et travaux publics : maçon, électricien, plombier-chauffagiste, peintre, plaquiste, carreleur, couvreur, charpentier, conducteur d'engins, canalisateur, étancheur, façadier, frigoriste-climaticien, technicien de réseaux de télécommunications ; artisanat et industrie : boulanger-pâtissier, boucher-charcutier, poissonnier, menuisier, métallier-serrurier, mécanicien automobile, carrossier-peintre, monteur en pneumatiques, opérateur de production, technicien de maintenance, conducteur de machines d'impression, usineur, opérateur en plasturgie, opérateur de l'agroalimentaire, prothésiste dentaire ; hôtellerie-restauration : cuisinier, serveur, plongeur, employé d'étage, employé de restauration rapide, agent de restauration collective, réceptionniste d'hôtel ; santé, soins et services : infirmier, ambulancier, aide-soignant, aide à domicile, auxiliaire de puériculture, préparateur en pharmacie, technicien de laboratoire, agent de service hospitalier, masseur-kinésithérapeute, assistant dentaire, auxiliaire vétérinaire, éducateur spécialisé, coiffeur, esthéticien, agent de propreté, agent de blanchisserie, agent de collecte des déchets, agent technique de collectivité, agent de sécurité ; commerce, transport et logistique : vendeur, fleuriste, opticien-lunetier, employé de libre-service, hôte de caisse, chauffeur-livreur, conducteur routier, déménageur, conducteur de bus et d'autocar, conducteur de taxi ou de VTC, coursier, préparateur de commandes, cariste ; bureau, enseignement et animation : employé de bureau, téléconseiller, informaticien, formateur, animateur de loisirs ; spectacle : technicien du spectacle ; nature : jardinier-paysagiste, élagueur, bûcheron, ouvrier agricole, ouvrier d'élevage, palefrenier-soigneur.",
+  "Relecture de la bibliothèque métier : les 48 premiers métiers ont été relus par secteur, avec 212 corrections, dont 23 erreurs de fond (autorisation de conduite et Caces, bruit, formaldéhyde en coiffure, soudage du galvanisé, agents CMR…). Les 32 suivants sont contrôlés et relus par sondage ; ce qui reste à faire confirmer par un préventeur est consigné métier par métier.",
+  "Table NAF → métiers : chaque métier indique les activités où il s'exerce en NAF 2025 (codes APE attribués par l'INSEE à partir du 1er janvier 2027, 211 codes) et en NAF rév. 2 (209 codes), d'après la table de correspondance officielle de l'INSEE. Un code de l'une ou l'autre nomenclature permet ainsi de proposer des métiers, sans appel réseau.",
+  "Sources : 928 pages ajoutées pour la bibliothèque métier, consultées les 12 et 13/12/2026.",
+  "Pénibilité : code de chaque facteur du compte professionnel de prévention dans la DSN (05 à 10, bloc S21.G00.34, cahier technique CT2026.1.2)."
+ ],
+ "fichiers": {
+  "dangers": {
+   "chemin": "2026.12.4/dangers.json",
+   "sha256": "b10a425104009f50fbede8fa4b48159f32404424e19747e08749159a1986f224",
+   "octets": 39091
+  },
+  "cadreLegal": {
+   "chemin": "2026.12.4/cadreLegal.json",
+   "sha256": "cf94de62a0708b5e45a3b6e1dba25bd85d1a591df6270606ca4a36d59c3039d6",
+   "octets": 6280
+  },
+  "sources": {
+   "chemin": "2026.12.4/sources.json",
+   "sha256": "3fdc795ddaf4ccef425b49d8649fb46f50edb7598dcbcb8d32d71c7b0eabf33f",
+   "octets": 233230
+  },
+  "principes": {
+   "chemin": "2026.12.4/principes.json",
+   "sha256": "848394edd05ca1a012dbae466fabfa53f444b3b1d587e6ce1478cacef1c531ac",
+   "octets": 509
+  },
+  "penibilite": {
+   "chemin": "2026.12.4/penibilite.json",
+   "sha256": "9dad7fc73e066e23976e296f317b0c9c11dad589fcf8773e7349251849a102b1",
+   "octets": 1872
+  },
+  "vlep": {
+   "chemin": "2026.12.4/vlep.json",
+   "sha256": "25be34049c1251d06b646923f99f88af4518e1f787dd9b0f84f4991317bce46c",
+   "octets": 199455
+  },
+  "cmr": {
+   "chemin": "2026.12.4/cmr.json",
+   "sha256": "6f6fd1aa6d56de4454a72c7535719a6fe76d40c7216cc76144d828304cd3921e",
+   "octets": 1056341
+  },
+  "mentionsH": {
+   "chemin": "2026.12.4/mentionsH.json",
+   "sha256": "daf6c33852724a32b4ecfe74ff98ce65240fc1907b9f81be2620e2f77552b291",
+   "octets": 25613
+  },
+  "rh": {
+   "chemin": "2026.12.4/rh.json",
+   "sha256": "eb927ee22bc66deb5095e0c7ba1355c48e0a806e948bdd59e118e7d27d2d56aa",
+   "octets": 61602
+  },
+  "secteurs": {
+   "chemin": "2026.12.4/secteurs.json",
+   "sha256": "6e1f71c241bbc07708201cbd3a68b26fb36d56ab7f67a2cf757fe08437e5d3ed",
+   "octets": 12376
+  },
+  "transverses": {
+   "chemin": "2026.12.4/transverses.json",
+   "sha256": "3e71d229fcc0239fc65c1baf5ded3941a1fdc6c0220f7cbcf52a84e7300208b7",
+   "octets": 31
+  },
+  "chaleur": {
+   "chemin": "2026.12.4/chaleur.json",
+   "sha256": "b8c3475cbdb0c05b3f64e72c5ee48b78716a059310312c838df171411cd3a02d",
+   "octets": 5909
+  },
+  "affichages": {
+   "chemin": "2026.12.4/affichages.json",
+   "sha256": "e77c4c780a9974d94a5378eb6fa76351d18fe2e0fcbef49b9502ed86340e7460",
+   "octets": 24189
+  },
+  "metiers": {
+   "chemin": "2026.12.4/metiers.json",
+   "sha256": "672cd6345976bf5353f5a26124c31184ae8f1dfc5b992dd558b63e2cee3a08d2",
+   "octets": 2140378
+  },
+  "activites": {
+   "chemin": "2026.12.4/activites.json",
+   "sha256": "2f71c5039b5697a98f47499ee5400f6a8704991aec6f53d6ceeda60023de06d6",
+   "octets": 19161
+  },
+  "vecteurs": {
+   "chemin": "2026.12.4/vecteurs.json",
+   "sha256": "a6f441e51ecb39636cde77b4cd7cf79422380666430d750c636bac3da4eb7c35",
+   "octets": 3069832
+  }
+ },
+ "empreintes": [
+  {
+   "url": "https://www.inrs.fr/demarche/evaluation-risques-professionnels/ce-qu-il-faut-retenir.html",
+   "empreinte": "c0535628514e4b548e8a6a19fb8944c84770bf3f5ecba176a7668d967cfb5e54",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/demarche/document-unique.html",
+   "empreinte": "2b49c9dc5e82cd80d3306bc572874e562adb03b791e2f766ff51ecae48dc086b",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/media.html?refINRS=ED%206403",
+   "empreinte": "71492637c0c429bb67f8e314251165d13f86d21a08b3f5c1867397ecec3077c2",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/publications/bdd/vlep.html",
+   "empreinte": "bf30bed9b512bfea2055344925f8650713c6113cf034327418edcf8a66c69b59",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/risques/chimiques/reglementation.html",
+   "empreinte": "b3570ec674d59db5c390eb325d47582103658ba052240e17922f4fb35c1ba1db",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/risques/cmr-agents-chimiques.html",
+   "empreinte": "8eb8b02699ff51e080c4502bbed2488e66533c8a57ceee5521d65acba0d45539",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/metiers/oira-outil-tpe.html",
+   "empreinte": "28eb70875bb27c1707fa000f4ead19b70b9a92d5722fc5f65a169b3d8aab0939",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/publications/outils/seirich.html",
+   "empreinte": "7b8ad7326109dd854bf823e2f4707826128f5145f523a95397a030cf74452791",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/risques/agressions-violences-externes.html",
+   "empreinte": "8103f54cda7d5f52b4883239a387f2b790a0d92e26c95d7e196f2bb19c1bdf22",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.preventionbtp.fr/outils-en-ligne/document-unique",
+   "empreinte": "45d99239eb926866340588987f83de72eeae734b582911950ac7f541a205de0b",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://ssa.msa.fr/risques/",
+   "empreinte": "5aaed7216b1571305a61c35c4c5755a214d9920258f92ecceb26cb41155cf446",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.carsat-aquitaine.fr/home/entreprise/risques-professionnels/demarche-de-prevention.html",
+   "empreinte": "6c9590bcc5a3cd903c9305075a144a6205d166486299879e15ba73f8cb80f8b2",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.carsat-pl.fr/home/entreprise/prevenir-risques-professionnels/demarche-prevention.html",
+   "empreinte": "2459e519e7a8d5f1fde1af5da847a7997d4de2aa429cb71b420cb8e1ab1c3cd2",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.carsat-bfc.fr/entreprise/mettre-en-place-une-demarche-de-prevention",
+   "empreinte": "de4af50af54903bd97a3c4c6f81ca2e34ff6af2fdd4e80c79bf912b822ee9c97",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.carsat-cvl.fr/home/entreprise/prevenir-risques-pros/mettre-en-place-une-demarche-de.html",
+   "empreinte": "22907a8c5d8ef971883890e0bb9d4f526fcd9b6f37d85a0e16cea86e4afe55da",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/risques/chaleur/reglementation.html",
+   "empreinte": "2997b22bc9015c33de8d5ffd544b500b97c62d9152ccfcddec87707e239a63f3",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/risques/bruit/reglementation.html",
+   "empreinte": "2b84e5d8bd41a180210d5f180a56904e92fa29fe7194730fd0f47445bd92095e",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://travail-emploi.gouv.fr/le-document-unique-devaluation-des-risques-professionnels-duerp",
+   "suivi": "flux",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.anact.fr/guide-risques-psychosociaux-des-cles-pour-une-prevention-adaptee",
+   "suivi": "plan",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.anact.fr/sante-femmes-travail-agenda-sensibilisation-formation-region",
+   "suivi": "plan",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.prc.cnrs.fr/outils/la-liste-des-substances-cmr/",
+   "empreinte": "d88a363cb4646699ab849013bda6faaafd3509bd41d14ccf029104179f992555",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/risques/cmr-agents-chimiques/reglementation.html",
+   "empreinte": "729b1f2c2b94c7530547e5205ceee708622aeca4cf916b5ea570d0e6aae5886d",
+   "relueLe": "2026-12-12"
+  },
+  {
+   "url": "https://www.inrs.fr/publications/bdd/far-fas.html",
+   "empreinte": "5a879c595c2bfbaed9293368f833d7c27e0adcbfff608acd8bdb2c087e3437f0",
+   "relueLe": "2026-12-12"
+  }
+ ],
+ "publiePar": "Patrick Gareau",
+ "application": "1.13.0"
+}
